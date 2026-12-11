@@ -38,9 +38,13 @@ Interested in Fullstack Dev, Competitive Programming, Robotics, AI and Cyber Sec
   <img src="https://github.com/devicons/devicon/blob/master/icons/arduino/arduino-original-wordmark.svg" title="Arduino" alt="Arduino" width="40" height="40"/>
 </div>
 
-### :fire: My Stats :
-![KitzSonx's GitHub stats](https://github-readme-stats.vercel.app/api?username=KitzSonx&show_icons=true&theme=transparent)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=KitzSonx&layout=compact)
+
+### 🔥 My Stats :
+
+![KitzSonx's GitHub stats](https://gitshine.com/api?username=KitzSonx&show_icons=true&theme=transparent)
+
+![Top Langs](https://gitshine.com/api/top-langs/?username=KitzSonx&layout=compact)
+
 
 ---
 
