@@ -42,7 +42,6 @@ Interested in Fullstack Dev, Competitive Programming, Robotics, AI and Cyber Sec
 ### 🔥 My Stats :
 
 ![KitzSonx's GitHub stats](https://gitshine.com/api?username=KitzSonx&show_icons=true&theme=transparent)
-
 ![Top Langs](https://gitshine.com/api/top-langs/?username=KitzSonx&layout=compact)
 
 
