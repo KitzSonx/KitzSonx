@@ -1,6 +1,6 @@
 # Hi There 👋 I'm Kittinan Songkham (Fight)
 CEDT04 @ Chulalongkorn University.
-<bl></bl>
+
 Interested in Fullstack Dev, Competitive Programming, Robotics, AI and Cyber Security
 
 <div id="header" align="left">
