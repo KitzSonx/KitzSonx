@@ -1,62 +1,46 @@
-# Hi There 👋 I'm Kittinan Songkham (Fight)
-CEDT04 @ Chulalongkorn University.
+# Hi there 👋 I'm Kittinan Songkham (Fight)
 
-Interested in Fullstack Dev, Competitive Programming, Robotics, AI and Cyber Security
+First-year Computer Engineering and Digital Technology student (CEDT04) at Chulalongkorn University.
 
-<div id="header" align="left">
-  <img src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="100"/>
-  <img src="https://media.giphy.com/media/6KirhLJyR7oMcwgJQk/giphy.gif" width="100"/>
-  <br/>
-  <img src="https://komarev.com/ghpvc/?username=your-github-KitzSonx&style=flat-square&color=blue" alt="account counter"/>
+I build full-stack applications and integrate AI into systems for flood monitoring and forecasting. I'm also interested in competitive programming, robotics, and cybersecurity.
+
+<div align="left">
+  <img src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="100" alt="Waving robot" />
 </div>
 
-[![Gmail Badge](https://img.shields.io/badge/-knanz8404@gmail.com-c14438?style=flat&logo=Gmail&logoColor=white)](mailto:knanz8404@gmail.com)
-
----
-
-### :hammer_and_wrench: Languages and Tools :
-<div>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/python/python-original-wordmark.svg" title="Python" alt="Python" width="40" height="40"/>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/cplusplus/cplusplus-original.svg" title="cpp" alt="cpp" width="40" height="40"/> 
-  <img src="https://github.com/devicons/devicon/blob/master/icons/java/java-original-wordmark.svg" title="Java" alt="Java" width="40" height="40"/> 
-  <img src="https://github.com/devicons/devicon/blob/master/icons/react/react-original-wordmark.svg" title="React" alt="React" width="40" height="40"/> 
-  <img src="https://github.com/devicons/devicon/blob/master/icons/html5/html5-original.svg" title="HTML5" alt="HTML" width="40" height="40"/> 
-  <img src="https://github.com/devicons/devicon/blob/master/icons/css3/css3-plain-wordmark.svg"  title="CSS3" alt="CSS" width="40" height="40"/> 
-  <img src="https://github.com/devicons/devicon/blob/master/icons/javascript/javascript-original.svg" title="JavaScript" alt="JavaScript" width="40" height="40"/>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/typescript/typescript-original.svg" title="Typescript" alt="Typescript" width="40" height="40"/>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/php/php-original.svg" title="Php" alt="Php" width="40" height="40"/>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/mysql/mysql-original-wordmark.svg" title="MySQL"  alt="MySQL" width="40" height="40"/> 
-  <img src="https://github.com/devicons/devicon/blob/master/icons/nodejs/nodejs-original-wordmark.svg" title="NodeJS" alt="NodeJS" width="40" height="40"/> 
-  <img src="https://github.com/devicons/devicon/blob/master/icons/apache/apache-original-wordmark.svg" title="Apache" alt="Apache" width="40" height="40"/> 
-  <img src="https://github.com/devicons/devicon/blob/master/icons/git/git-original-wordmark.svg" title="Git" **alt="Git" width="40" height="40"/>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/docker/docker-plain-wordmark.svg" title="Docker" alt="Docker" width="40" height="40"/> 
-  <img src="https://github.com/devicons/devicon/blob/master/icons/ros/ros-original-wordmark.svg" title="Ros" alt="Ros" width="40" height="40"/> 
-  <img src="https://github.com/devicons/devicon/blob/master/icons/raspberrypi/raspberrypi-original.svg" title="Raspberrypi" alt="Raspberrypi" width="40" height="40"/> 
-  <img src="https://github.com/devicons/devicon/blob/master/icons/pytorch/pytorch-original.svg" title="Pytorch" alt="pytorch" width="40" height="40"/>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/ubuntu/ubuntu-original.svg" title="Ubuntu" alt="Ubuntu" width="40" height="40"/>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/googlecloud/googlecloud-original.svg" title="Googlecloud" alt="Googlecloud" width="40" height="40"/>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/arduino/arduino-original-wordmark.svg" title="Arduino" alt="Arduino" width="40" height="40"/>
-</div>
-
-
-### 🔥 My Stats :
-
-![KitzSonx's GitHub stats](https://gitshine.com/api?username=KitzSonx&show_icons=true&theme=transparent)
-![Top Langs](https://gitshine.com/api/top-langs/?username=KitzSonx&layout=compact)
-
-
----
-
-## 🔧 Skills
-- **Programming**: C, C++, Python, JavaScript, Java
-- **Robotics**: ROS, Arduino, Microcontrollers
-- **Web Development**: React, Tailwind CSS, Node.js
-- **AI / Machine Learning**: LSTM, OpenCV, Model Training
+[![Email](https://img.shields.io/badge/Email-Contact%20me-c14438?style=flat&logo=gmail&logoColor=white)](mailto:knanz8404@gmail.com)
+![GitHub profile views](https://komarev.com/ghpvc/?username=KitzSonx&style=flat-square&color=blue)
 
 ## 🚀 Featured Projects
-| Project | Technologies | Link |
-|-------|-----------|------|
-| Flood Forecasting System using LSTM | Python, LSTM, MySQL, Line Chatbot | [View Project](https://github.com/xxxx/water-level-forecast-lstm) |
-| Rescue Robot with microROS | Python, ROS, Ubuntu | [View Project](https://github.com/xxxx/robot-rescue) |
-| A* algorithm on grid in Robot Sim | C, C#, Robot Sim | [View Project](https://github.com/xxxx/Astar-algo) |
-| FloodEye: Water Level Monitoring via IP Camera | Python, SAM Model, Google Colab, RTSP, LINE Chatbot | [View Project](https://github.com/xxxx/Flood-eye) |
+
+| Project | What I worked on |
+| --- | --- |
+| [**SmartFlood AI**](https://github.com/KitzSonx/SmartFloodAI-Predictive-Water-Alert-System) | Built the web dashboard, backend, and LINE chatbot. Integrated a teammate's LSTM model to deliver three-hour water-level forecasts. Our team won first place in the high school division of the 20th SCB Challenge. |
+| [**FloodEye**](https://github.com/KitzSonx/RealTime-Water-Monitoring-SAM) | Used the Segment Anything Model (SAM) to identify the waterline in camera images, converted pixel measurements to water levels, and sent LINE alerts when risk levels changed. Ranked in the national top 20 out of 432 teams. |
+| **Heartful** | Independently built and deployed a student well-being diary and counselor dashboard for a school guidance program serving 350 students across 19 classes. |
+| [**LUMI**](https://github.com/KitzSonx/LUMI-AI-Educational-Platform) | Designed the architecture and built a web prototype for adaptive learning at Jump Thailand Hackathon 2026. |
+| [**Robo Rescue**](https://github.com/KitzSonx/RoboRescue-microROS) | Led the team and worked on mapping and path planning with ROS 2, SLAM, and Nav2. We placed third nationally in the 2025 TPA Robo Rescue with micro-ROS competition. The repository documents the system architecture. |
+| [**A\* Grid Navigation Robot**](https://github.com/KitzSonx/AStar-Grid-Navigation-Robot) | Implemented A* pathfinding in C# and translated grid paths into movement commands for a robot simulator. |
+
+## 🛠️ Languages and Tools
+
+<div>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" title="Python" alt="Python" width="36" height="36" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" title="C++" alt="C++" width="36" height="36" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" title="TypeScript" alt="TypeScript" width="36" height="36" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" title="React" alt="React" width="36" height="36" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" title="Next.js" alt="Next.js" width="36" height="36" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" title="PostgreSQL" alt="PostgreSQL" width="36" height="36" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" title="Google Cloud" alt="Google Cloud" width="36" height="36" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" title="Git" alt="Git" width="36" height="36" />
+</div>
+
+- **Software:** React, Next.js, Node.js, PostgreSQL, MySQL, Supabase
+- **Applied AI:** Computer vision, OpenCV, SAM, ML model integration
+- **Robotics:** ROS 2, micro-ROS, Nav2, SLAM, ESP32
+
+## 🧩 Competitive Programming
+
+Selected for POSN Computer Olympiad Camp 2 at Chiang Mai University in 2023 and 2024. I also tutored students preparing for the Camp 1 entrance exam.
+
+[Camp 1 study notes](https://github.com/KitzSonx/O-Com-Camp1) · [Camp 2 study notes](https://github.com/KitzSonx/O-Com-Camp2)
